@@ -26,7 +26,7 @@ Si un integrante del grupo reutiliza el código para fines personales sin autori
 
 ### Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
 
-
+Según los artículo 21 de la ley 7642 se debe proporcionar información amplia y detallada al profesional que se encargue del proyecto para que el proyecto pueda tener normal continuidad.
 
 
 
