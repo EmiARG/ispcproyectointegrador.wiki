@@ -20,19 +20,11 @@ Si un integrante del grupo reutiliza el código para fines personales sin autori
 
 ### Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a la empresa.
 
+El instrumento legal nacional que aplica es la Ley de Protección de los Datos Personales (ley 25326) y la modificación del código penal que ésta indica, que establece penas de hasta dos años para quien "a sabiendas e ilegítimamente, o violando sistemas de confidencialidad y seguridad de datos, accediere, de cualquier forma, a un banco de datos personales".
 
 ### Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
 
 
 ### Si el cliente decide reemplazar el sistema por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas.
 
-Según los artículo 21 de la ley 7642 se debe proporcionar información amplia y detallada al profesional que se encargue del proyecto para que el proyecto pueda tener normal continuidad.
-
-
-
-
-
-
-
-
-
+Se debe actuar de forma ética y profesional, proporcionando información amplia y detallada al profesional que se encargue del proyecto para lograr una transición ordenada y prolija, evitando cualquier tipo de interrupción o funcionamiento anormal en el sistema. Es importante tener una actitud cooperativa y respetar los términos contractuales. 
