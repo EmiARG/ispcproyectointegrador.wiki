@@ -12,3 +12,12 @@ Según los artículos 4 y 6 de la ley provincial 7642 la pena que corresponde po
 Según el articulo 22 y 61 de la ley 7642 lo correcto es poner en conocimiento al Tribunal Arbitral y de Disciplina del CPCIC
 
 ### Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+Si un integrante del grupo reutiliza el código para fines personales sin autorización y no hay estipulaciones claras en el contrato de confidencialidad, es necesario denunciar esta conducta al Consejo de Ciencias Informáticas de Córdoba. Esto se basa en la infracción a la Ley 11.723 de Derechos de Autor y los artículos del Código Penal Argentino, específicamente el Artículo 172 - Estafa y el Artículo 173, Inciso 11 - Defraudación.
+
+
+
+
+
+
+
+
