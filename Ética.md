@@ -12,7 +12,7 @@ Según los artículos 4 y 6 de la ley provincial 7642 la pena que corresponde po
 
 ### Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
 
-Según el articulo 22 y 61 de la ley 7642 lo correcto es poner en conocimiento al Tribunal Arbitral y de Disciplina del CPCIC
+Dado que es una infracción a la ley 25326 y por tanto al Código Penal es debido informar a la autoridad competente además de (según el articulo 22 y 61 de la ley 7642) poner en conocimiento al Tribunal Arbitral y de Disciplina del CPCIC
 
 ### Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
 
