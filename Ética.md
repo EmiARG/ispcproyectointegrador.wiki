@@ -1,6 +1,14 @@
 ### Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas
 
-Somos una empresa de soluciones informáticas especializada en sistemas de gestión para hospitales y servicios de salud.
+Somos una empresa de soluciones informáticas especializada en sistemas de gestión para hospitales y servicios de salud. Como socios de la empresa tenemos igual porcentaje de participación en el proyecto.
+
+Las cláusulas del contrato que se firmó con el cliente incluyen:
+* Funciones y Responsabilidades: cada socio tiene una función especifica y responsabilidad en cada una de las tareas a realizar durante el proyecto.
+* Exclusividad: durante el desarrollo del procedimiento no se exigirá exclusividad y los socios podrán participar libremente en cualquier otro proyecto siempre y cuando no haya incompatibilidades éticas.
+* Duración del Acuerdo: se establece un tiempo adecuado, consensuado entre las partes para la puesta a punto del sistema.
+* Confidencialidad: los socios tienen expresamente prohibido divulgar información sobre el proyecto y los datos involucrados con cualquier tercero ajeno.
+* Matriculación y Cumplimiento Legal: el cliente se encargará de los gastos de matriculación mientras sea la duración del proyecto, además de cualquier otro gastos administrativos necesarios para los cumplimentar las condiciones legales pertinentes.
+*  Honorarios: por la ejecución del proyecto se abonarán los honorarios previamente pactados distribuyéndose en un 70% al comienzo del proyecto y un 30% al finalizar.
 
 ### Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión.
 
