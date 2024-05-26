@@ -32,7 +32,7 @@ El instrumento legal nacional que aplica es la Ley de Protección de los Datos P
 
 ### Cuando los programadores incurren en una negligencia, a qué instrumento legal se acude y quien.
 
-En el caso de haber una negligencia de parte de uno de los programadores dentro de una empresa clínica puede haber implicaciones éticas y legales serias, ya que puede generar graves problemas y verse afectada la actividad de la empresa y de los mismos pacientes. Las partes afectadas pueden acudir a asesoramiento legal de abogados especializados en derecho informático o tecnológico.
+En el caso de haber una negligencia de parte de uno de los programadores dentro de una empresa clínica puede haber implicaciones éticas y legales serias, ya que puede generar graves problemas y verse afectada la actividad de la empresa y de los mismos pacientes. Las partes afectadas pueden acudir a asesoramiento legal de abogados especializados.
 En cierto caso se puede acudir a La ley de PROTECCION DE LOS DATOS PERSONALES (Ley 25.326) es una norma de orden público que regula la actividad de las bases de datos que registran información de carácter personal. Debiendo cumplir su sanción administrativa y penal correspondiente.
 La Ley Provincial 7642/87, puede aplicar varios instrumentos legales para abordar la negligencia de los programadores en materia de informática y tecnología.
 
