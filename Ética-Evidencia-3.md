@@ -18,16 +18,14 @@
 +++2- Si el código es replicado sin autorización la ley de propiedad intelectual nos va a proteger y el infractor enfrentará
    acciones legales.+++
 
-## **(3)Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la 
-     empresa.**
+## **(3)Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
 3- El instrumento legal que nos ampara es el régimen de Derecho de Autor (Ley 11723) y el convenio de Berna (Ley 25140)
    y la reutilización del código para fines personales fuera del país infringe nuestros derechos como autores. Será reprimido 
    con la pena establecida por el artículo 172 del Código Penal, el que de cualquier manera y en cualquier forma defraude los 
    derechos de propiedad intelectual que reconoce esta Ley.
 
-## **(4)Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la 
-     empresa.**
+## **(4)Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
 4- El instrumento legal que ampara a nuestra empresa ante esta situación principalmente es el convenio de Budapest (Ley 27411)
    Es un tratado internacional que aborda delitos cibernéticos. Con esta ley buscaremos asistencia legal.
@@ -42,8 +40,7 @@
    y seguridad. Implica evaluar los riesgos, implementar medidas de seguridad adecuadas, mantener registros y realizar auditorías
    periódicas para garantizar el cumplimiento de la ley y proteger la información.
 
-## **(6)Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar 
-     jurídicamente.**
+## **(6)Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.**
 
 6- El usuario ha recurrido a la Ley de Protección de Datos Personales (Ley 25326). Nos respaldamos en que cumplimos todas las 
    disposiciones de la ley, incluidos los principios de consentimiento, finalidad, seguridad, calidad, acceso y confidencialidad
