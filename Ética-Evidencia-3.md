@@ -12,8 +12,8 @@
 
 ## **(2)Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
 
-+++2- Si el código es replicado sin autorización la ley de propiedad intelectual nos va a proteger y el infractor enfrentará
-   acciones legales.+++
+2- Si el código es replicado sin autorización la ley de propiedad intelectual (Ley 11723) nos va a proteger y el infractor enfrentará
+   acciones legales. Si bien el ha formado parte del equipo creador de nuestro software nos enfocaremos en el articulo 17 de la ley donde dice claramente, "No se considera colaboración la mera pluralidad de autores, sino en el caso en que la propiedad no pueda dividirse sin alterar la naturaleza de la obra".
 
 ## **(3)Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
