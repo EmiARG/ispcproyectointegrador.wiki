@@ -3,15 +3,12 @@
 ## **(1)Enumerar los pasos para que el programa sea parte del Registro Nacional de software.**
 
 1- Los pasos que deberíamos seguir para que nuestro programa forme parte del Registro Nacional de software son:
-    1) Presentarnos ante la Dirección Nacional del Derecho de Autor (DNDA)
-    2) Completaremos los datos del trámite
-    3) Presentaremos los comprobantes de pago del trámite ($2500) y la tasa (0.2% del costo del ejemplar)
-    4) Nos otorgarán un número de expediente electrónico y dos carátulas (carátula variable y carátula del expediente)
-    5) Para finalizar el trámite enviaremos el programa (código ejecutable, el solicitante podrá presentar el código fuente 
-      de las obras publicadas de software de modo cifrado o encriptado, siendo responsable el titular de proveer las herramientas 
-      necesarias en caso que dicho código tenga que ser descifrado o desencriptado, a requerimiento de cualquier autoridad 
-      legitimada) y la impresión de las dos carátulas a las sedes de la dirección nacional del derecho de autor.
-    6) Revisarán nuestra solicitud, y una vez aprobada recibiremos un certificado que confirma el registro del software.
+1. Presentarnos ante la Dirección Nacional del Derecho de Autor (DNDA)
+2. Completaremos los datos del trámite
+3. Presentaremos los comprobantes de pago del trámite (500) y la tasa (0.2% del costo del ejemplar)
+4. Nos otorgarán un número de expediente electrónico y dos carátulas (carátula variable y carátula del expediente)
+5. Para finalizar el trámite enviaremos el programa (código ejecutable, el solicitante podrá presentar el código fuente de las obras publicadas de software de modo cifrado o encriptado, siendo responsable el titular de proveer las herramientas necesarias en caso que dicho código tenga que ser descifrado o desencriptado, a requerimiento de cualquier autoridad legitimada) y la impresión de las dos carátulas a las sedes de la dirección nacional del derecho de autor.
+6. Revisarán nuestra solicitud, y una vez aprobada recibiremos un certificado que confirma el registro del software.
 
 ## **(2)Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software**
 
