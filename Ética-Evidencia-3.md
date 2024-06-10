@@ -17,16 +17,13 @@
 
 ## **3)Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
-3- El instrumento legal que nos ampara es el régimen de Derecho de Autor (Ley 11723) y el convenio de Berna (Ley 25140)
-   y la reutilización del código para fines personales fuera del país infringe nuestros derechos como autores. Será reprimido 
-   con la pena establecida por el artículo 172 del Código Penal, el que de cualquier manera y en cualquier forma defraude los 
-   derechos de propiedad intelectual que reconoce esta Ley.
+3- El instrumento legal que ampara a nuestra empresa ante esta situación principalmente es el convenio de Budapest (Ley 27411)
+   Es un tratado internacional que aborda delitos cibernéticos. Con esta ley buscaremos asistencia legal.
 
 ## **4)Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.**
 
-4- El instrumento legal que ampara a nuestra empresa ante esta situación principalmente es el convenio de Budapest (Ley 27411)
-   Es un tratado internacional que aborda delitos cibernéticos. Con esta ley buscaremos asistencia legal.
-
+4- El instrumento legal que ampara a nuestra empresa ante esta situación principalmente es el convenio de Budapest (Ley 27411) al igual que la situación anterior dichos actos que puedan poner en peligro la confidencialidad, integridad y disponibilidad de los datos. Nos facilitará su detección, investigación y sanción, a nivel internacional y estableciendo acciones que permitan una cooperación con el otro país rápida y fiable.
+   
 ## **5)Describir cómo se debe implementar seguridad según la Ley de Protección de Datos Personales.**
 
 5- Según la ley de protección de datos personales, el responsable o usuario del archivo de datos debe adoptar las medidas 
